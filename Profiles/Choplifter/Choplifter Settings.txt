@@ -1,0 +1,13 @@
+# 
+# Profile Settings
+# 
+profile.name Choplifter                    # Profile Name
+# profile.image http://192.168.1.219/Profiles/Choplifter/CHOPLIFTER_WEB.shgr
+profile.image CHOPLIFTER.shgr
+
+# 
+# SmartPort Settings
+# 
+smartport.number 1                         # 0-9
+#smartport.disk1 http://192.168.1.219/Profiles/Choplifter/CHOPLIFTER_WEB.po
+smartport.disk1 CHOPLIFTER.po
